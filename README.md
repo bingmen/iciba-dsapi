@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![There is beauty in letting go.](https://staticedu-wps-cache.iciba.com/image/8f826fe4889239c224417136d408aecd.png)
+![The quiet of late autumn heals loud days.](https://staticedu-wps-cache.iciba.com/image/b927a8c24574dee3d52964c674ad73dc.png)
 
 ## 🚀 项目
 
