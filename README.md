@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![The quiet of late autumn heals loud days.](https://staticedu-wps-cache.iciba.com/image/b927a8c24574dee3d52964c674ad73dc.png)
+![The last leaves fall, making room for the coming snow.](https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png)
 
 ## 🚀 项目
 
