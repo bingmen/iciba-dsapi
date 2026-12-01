@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![The last leaves fall, making room for the coming snow.](https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png)
+![Cold mornings make warm hands a treasure.](https://staticedu-wps-cache.iciba.com/image/5e811a1021629cf4481d9a512d9feb70.png)
 
 ## 🚀 项目
 
