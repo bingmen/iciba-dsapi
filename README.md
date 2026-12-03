@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Cold mornings make warm hands a treasure.](https://staticedu-wps-cache.iciba.com/image/5e811a1021629cf4481d9a512d9feb70.png)
+![A long coat carries more courage than it looks.](https://staticedu-wps-cache.iciba.com/image/9f7013d8ca172e270598d7d082f0bdaf.png)
 
 ## 🚀 项目
 
