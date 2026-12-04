@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![A long coat carries more courage than it looks.](https://staticedu-wps-cache.iciba.com/image/9f7013d8ca172e270598d7d082f0bdaf.png)
+![The shortest days still hold the longest stars.](https://staticedu-wps-cache.iciba.com/image/1ca5d4dedb723618b2e53c5e322d1375.png)
 
 ## 🚀 项目
 
