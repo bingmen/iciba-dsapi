@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![The shortest days still hold the longest stars.](https://staticedu-wps-cache.iciba.com/image/1ca5d4dedb723618b2e53c5e322d1375.png)
+![I am not afraid of storms, for I am learning how to sail my ship.](https://staticedu-wps-cache.iciba.com/image/93ac9c2d6bbf862d46f0f552579bc51a.png)
 
 ## 🚀 项目
 
