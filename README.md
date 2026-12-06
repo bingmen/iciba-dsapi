@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![I am not afraid of storms, for I am learning how to sail my ship.](https://staticedu-wps-cache.iciba.com/image/93ac9c2d6bbf862d46f0f552579bc51a.png)
+![Winter nights are just days wearing softer light.](https://staticedu-wps-cache.iciba.com/image/a280dc0d6094b09ef3186607aec1af84.png)
 
 ## 🚀 项目
 
