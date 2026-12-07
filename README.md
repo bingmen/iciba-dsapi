@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Winter nights are just days wearing softer light.](https://staticedu-wps-cache.iciba.com/image/a280dc0d6094b09ef3186607aec1af84.png)
+![Heavy snow arrives, and the world turns one page whiter.](https://staticedu-wps-cache.iciba.com/image/61c86fa552c99a1a7e9c956a9de5d4bf.png)
 
 ## 🚀 项目
 
