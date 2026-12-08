@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Heavy snow arrives, and the world turns one page whiter.](https://staticedu-wps-cache.iciba.com/image/61c86fa552c99a1a7e9c956a9de5d4bf.png)
+![Your breath in the cold proves you are trying.](https://staticedu-wps-cache.iciba.com/image/bf810a71e8649779e08d80b15c990144.png)
 
 ## 🚀 项目
 
