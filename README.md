@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Your breath in the cold proves you are trying.](https://staticedu-wps-cache.iciba.com/image/bf810a71e8649779e08d80b15c990144.png)
+![It is only with the heart that one can see rightly.](https://staticedu-wps-cache.iciba.com/image/faf1e35b54a16352da220b719967ab1c.png)
 
 ## 🚀 项目
 
