@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![It is only with the heart that one can see rightly.](https://staticedu-wps-cache.iciba.com/image/faf1e35b54a16352da220b719967ab1c.png)
+![Even if ordinary and clumsy, not giving up is itself a shining point.](https://staticedu-wps-cache.iciba.com/image/4915e8234d55437b1e13e92e647354f0.png)
 
 ## 🚀 项目
 
