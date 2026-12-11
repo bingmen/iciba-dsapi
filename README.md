@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Even if ordinary and clumsy, not giving up is itself a shining point.](https://staticedu-wps-cache.iciba.com/image/4915e8234d55437b1e13e92e647354f0.png)
+![Every road offers its own unique scenery, and every person is a singular existence.](https://staticedu-wps-cache.iciba.com/image/0af5bc0b281d1cbf47646954c4cc3d13.png)
 
 ## 🚀 项目
 
