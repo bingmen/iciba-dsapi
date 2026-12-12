@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Every road offers its own unique scenery, and every person is a singular existence.](https://staticedu-wps-cache.iciba.com/image/0af5bc0b281d1cbf47646954c4cc3d13.png)
+![Streetlights come on early, like patient friends.](https://staticedu-wps-cache.iciba.com/image/6de8b2ea3cf7db8aeb15db89a67010e7.png)
 
 ## 🚀 项目
 
