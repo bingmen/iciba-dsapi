@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Streetlights come on early, like patient friends.](https://staticedu-wps-cache.iciba.com/image/6de8b2ea3cf7db8aeb15db89a67010e7.png)
+![Ice on the river is just water practicing patience.](https://staticedu-wps-cache.iciba.com/image/f536456fd916ef3ae59e865b7e80d0f9.png)
 
 ## 🚀 项目
 
