@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Ice on the river is just water practicing patience.](https://staticedu-wps-cache.iciba.com/image/f536456fd916ef3ae59e865b7e80d0f9.png)
+![It is not in the stars to hold our destiny but in ourselves.](https://staticedu-wps-cache.iciba.com/image/893b784884b09c6133a11f8b91edcb21.png)
 
 ## 🚀 项目
 
