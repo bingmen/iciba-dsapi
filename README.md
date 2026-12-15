@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![It is not in the stars to hold our destiny but in ourselves.](https://staticedu-wps-cache.iciba.com/image/893b784884b09c6133a11f8b91edcb21.png)
+![Winter light turns an ordinary walk into gold.](https://staticedu-wps-cache.iciba.com/image/15e20a0004dfd48b43eb6b2643f2e9d8.png)
 
 ## 🚀 项目
 
