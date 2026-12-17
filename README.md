@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Winter light turns an ordinary walk into gold.](https://staticedu-wps-cache.iciba.com/image/15e20a0004dfd48b43eb6b2643f2e9d8.png)
+![The warmest hats are the ones knitted by hand.](https://staticedu-wps-cache.iciba.com/image/91143d8d2d20bae253c6179a425215ef.png)
 
 ## 🚀 项目
 
