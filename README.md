@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![The warmest hats are the ones knitted by hand.](https://staticedu-wps-cache.iciba.com/image/91143d8d2d20bae253c6179a425215ef.png)
+![Cold hands, warm tea, and a plan for tomorrow.](https://staticedu-wps-cache.iciba.com/image/6fa91cfa0281ea2edc3a6aae4d27629d.png)
 
 ## 🚀 项目
 
