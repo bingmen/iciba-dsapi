@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Cold hands, warm tea, and a plan for tomorrow.](https://staticedu-wps-cache.iciba.com/image/6fa91cfa0281ea2edc3a6aae4d27629d.png)
+![Even frozen rivers remember which way to run.](https://staticedu-wps-cache.iciba.com/image/c31f8ad139c9c2fa15726e0c3c8a939c.png)
 
 ## 🚀 项目
 
