@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Even frozen rivers remember which way to run.](https://staticedu-wps-cache.iciba.com/image/c31f8ad139c9c2fa15726e0c3c8a939c.png)
+![Count the streetlights, and feel less alone.](https://staticedu-wps-cache.iciba.com/image/27f7b1335c9f97f642e7849eefeb066c.png)
 
 ## 🚀 项目
 
