@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Count the streetlights, and feel less alone.](https://staticedu-wps-cache.iciba.com/image/27f7b1335c9f97f642e7849eefeb066c.png)
+![The longest night of the year is already turning.](https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png)
 
 ## 🚀 项目
 
