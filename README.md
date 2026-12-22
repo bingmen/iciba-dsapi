@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![The longest night of the year is already turning.](https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png)
+![Winter solstice: the longest night rolls out the returning light.](https://staticedu-wps-cache.iciba.com/image/9fa02e36ac2bcabb9c68291f93f0029e.png)
 
 ## 🚀 项目
 
