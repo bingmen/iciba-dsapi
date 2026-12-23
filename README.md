@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Winter solstice: the longest night rolls out the returning light.](https://staticedu-wps-cache.iciba.com/image/9fa02e36ac2bcabb9c68291f93f0029e.png)
+![Dumplings in the pot, and the year feels held.](https://staticedu-wps-cache.iciba.com/image/784c6b2e11fc19ba7012ed4af09be88f.png)
 
 ## 🚀 项目
 
