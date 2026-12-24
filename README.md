@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Dumplings in the pot, and the year feels held.](https://staticedu-wps-cache.iciba.com/image/784c6b2e11fc19ba7012ed4af09be88f.png)
+![We read to know we are not alone.](https://staticedu-wps-cache.iciba.com/image/4cca504b88b0287c7950f23e32634b9c.png)
 
 ## 🚀 项目
 
