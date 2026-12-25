@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![We read to know we are not alone.](https://staticedu-wps-cache.iciba.com/image/4cca504b88b0287c7950f23e32634b9c.png)
+![May you gather the courage to greet the new sun.](https://staticedu-wps-cache.iciba.com/image/fa4b5950b8f0fbcf41f22251595ca033.png)
 
 ## 🚀 项目
 
