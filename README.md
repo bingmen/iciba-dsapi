@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![May you gather the courage to greet the new sun.](https://staticedu-wps-cache.iciba.com/image/fa4b5950b8f0fbcf41f22251595ca033.png)
+![The colder it gets, the more you appreciate the weight of warmth.](https://staticedu-wps-cache.iciba.com/image/87cd9df4030e79417e2a721eddf15a4e.png)
 
 ## 🚀 项目
 
