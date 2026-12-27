@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![The colder it gets, the more you appreciate the weight of warmth.](https://staticedu-wps-cache.iciba.com/image/87cd9df4030e79417e2a721eddf15a4e.png)
+![Open the curtains; the winter sun kept its promise.](https://staticedu-wps-cache.iciba.com/image/0e275ffaa9f54cbe0d87022815c282b9.png)
 
 ## 🚀 项目
 
