@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Open the curtains; the winter sun kept its promise.](https://staticedu-wps-cache.iciba.com/image/0e275ffaa9f54cbe0d87022815c282b9.png)
+![The year is packing its bags, slowly and kindly.](https://staticedu-wps-cache.iciba.com/image/a1c913924fe2f59869e2b92d3cd501e6.png)
 
 ## 🚀 项目
 
