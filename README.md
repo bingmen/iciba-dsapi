@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![The year is packing its bags, slowly and kindly.](https://staticedu-wps-cache.iciba.com/image/a1c913924fe2f59869e2b92d3cd501e6.png)
+![Old calendars are stories waiting to be told again.](https://staticedu-wps-cache.iciba.com/image/d8a9e9d3e3203b3ddbf5662a90e14627.png)
 
 ## 🚀 项目
 
