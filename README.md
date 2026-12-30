@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Old calendars are stories waiting to be told again.](https://staticedu-wps-cache.iciba.com/image/d8a9e9d3e3203b3ddbf5662a90e14627.png)
+![Tomorrow is a blank page with better weather.](https://staticedu-wps-cache.iciba.com/image/41db0f09428a72736c42cd01ce5a0a24.png)
 
 ## 🚀 项目
 
