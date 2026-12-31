@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Tomorrow is a blank page with better weather.](https://staticedu-wps-cache.iciba.com/image/41db0f09428a72736c42cd01ce5a0a24.png)
+![Whatever happens tomorrow, we have had today.](https://staticedu-wps-cache.iciba.com/image/8ffa4d8260a8f2bdf48b0a94e2a22b45.png)
 
 ## 🚀 项目
 
