@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Whatever happens tomorrow, we have had today.](https://staticedu-wps-cache.iciba.com/image/8ffa4d8260a8f2bdf48b0a94e2a22b45.png)
+![Cheers! The new year just unlocked.](https://staticedu-wps-cache.iciba.com/image/f098358879de6a9fa6f44fc61705cd9e.png)
 
 ## 🚀 项目
 
@@ -14,9 +14,9 @@
 
 - `.github/workflows/iciba-dsapi-json.yml` — 工作流
 - `iciba-dsapi-json.py` — 每日更新 PY 脚本
-- `dsapi-json-2026/*.json` — 每日 JSON 对象
-- `dsapi-json-2026.json` — 年度  JSON 数组
-- `dsapi-json-2026.md` — 年度  MD 文件
+- `dsapi-json-2027/*.json` — 每日 JSON 对象
+- `dsapi-json-2027.json` — 年度  JSON 数组
+- `dsapi-json-2027.md` — 年度  MD 文件
 
 ## 🗂️ 归档
 
