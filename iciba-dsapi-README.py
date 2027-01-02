@@ -1,6 +1,6 @@
-# iciba-dsapi-README-0.6.0.py
+# iciba-dsapi-README-0.6.1.py
 # github.com/shenjuexiao
-# 20261120
+# 20270102
 
 # iciba-dsapi-README.py
 #!/usr/bin/env python3
@@ -58,6 +58,7 @@ README_TEMPLATE = """# 词霸每日一句
 
 ## 🗂️ 归档
 
+- 🐑 [2027](https://dsapi.bingmen.com/README-dsapi-2027.html)
 - 🐎 [2026](https://dsapi.bingmen.com/README-dsapi-2026.html)
 - 🐍 [2025](https://dsapi.bingmen.com/README-dsapi-2025.html)
 - 🐉 [2024](https://dsapi.bingmen.com/README-dsapi-2024.html)
@@ -70,6 +71,7 @@ README_TEMPLATE = """# 词霸每日一句
 
 ## 📦 存储
 
+- 🐑 [iciba-dsapi-2027](https://github.com/bingmen/iciba-dsapi-2027)
 - 🐎 [iciba-dsapi-2026](https://github.com/bingmen/iciba-dsapi-2026)
 - 🐍 [iciba-dsapi-2025](https://github.com/bingmen/iciba-dsapi-2025)
 - 🐉 [iciba-dsapi-2024](https://github.com/bingmen/iciba-dsapi-2024)
