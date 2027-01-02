@@ -1,6 +1,6 @@
 # 词霸每日一句
 
-![Cheers! The new year just unlocked.](https://staticedu-wps-cache.iciba.com/image/f098358879de6a9fa6f44fc61705cd9e.png)
+![January light is thin, but it is honest.](https://staticedu-wps-cache.iciba.com/image/5e811a1021629cf4481d9a512d9feb70.png)
 
 ## 🚀 项目
 
