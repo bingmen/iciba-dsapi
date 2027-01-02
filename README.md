@@ -20,6 +20,7 @@
 
 ## 🗂️ 归档
 
+- 🐑 [2027](https://dsapi.bingmen.com/README-dsapi-2027.html)
 - 🐎 [2026](https://dsapi.bingmen.com/README-dsapi-2026.html)
 - 🐍 [2025](https://dsapi.bingmen.com/README-dsapi-2025.html)
 - 🐉 [2024](https://dsapi.bingmen.com/README-dsapi-2024.html)
@@ -32,6 +33,7 @@
 
 ## 📦 存储
 
+- 🐑 [iciba-dsapi-2027](https://github.com/bingmen/iciba-dsapi-2027)
 - 🐎 [iciba-dsapi-2026](https://github.com/bingmen/iciba-dsapi-2026)
 - 🐍 [iciba-dsapi-2025](https://github.com/bingmen/iciba-dsapi-2025)
 - 🐉 [iciba-dsapi-2024](https://github.com/bingmen/iciba-dsapi-2024)
